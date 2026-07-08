@@ -1,0 +1,2 @@
+it is a third git text file
+now it is edietd from local
